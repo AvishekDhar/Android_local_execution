@@ -1,0 +1,16 @@
+[
+  {
+    "TestName": "BR App Test Iteration:1",
+    "Status": "Passed",
+    "Metrics": {
+      "appLaunchTime": "3.88"
+    }
+  },
+  {
+    "TestName": "BR App Test Iteration:2",
+    "Status": "Passed",
+    "Metrics": {
+      "appLaunchTime": "6.61"
+    }
+  }
+]

@@ -1,0 +1,31 @@
+{
+    "android": [
+      {
+        "platformName": "Android",
+        "appium:deviceName": "3200947252e9867b",
+        "appium:platformVersion": "10",
+        "appium:automationName": "UiAutomator2",
+        "appium:appPackage": "com.bleacherreport.android.teamstream",
+        "appium:appActivity": "com.bleacherreport.phoenix.ui.feature.main.MainActivity",
+        "appium:app": "/Users/avishekdhar/downloads/Bleacher-Report-Android-Phoenix-Release-10.6.0.102.apk",
+        "appium:newCommandTimeout": 240,
+        "appium:autoGrantPermissions": true
+      }
+    ],
+    "reset": {
+        "appium:noReset": false,
+        "appium:fullReset": true
+    },
+    "ios": [
+      {
+        "platformName": "iOS",
+        "appium:deviceName": "iPhone Simulator",
+        "appium:platformVersion": "16.4",
+        "appium:automationName": "XCUITest",
+        "appium:app": "/absolute/path/to/ios-app.app",
+        "appium:noReset": false,
+        "appium:fullReset": true,
+        "appium:newCommandTimeout": 240
+      }
+    ]
+  }
